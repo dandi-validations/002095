@@ -1,0 +1,52 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 002095 from its S3 manifest ===
+fromkey(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002095/sub-an251002c/sub-an251002c_ses-an251002c-251120-CNOInfusion_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002095/sub-xl251215b/sub-xl251215b_ses-xl251215b-260316-IPCNO_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002095/sub-an251002c/sub-an251002c_ses-an251002c-251118-IPCNO_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002095/sub-an251002c/sub-an251002c_ses-an251002c-251119-salineInfusion_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002095/sub-an251002c/sub-an251002c_ses-an251002c-251117-IPSaline_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002095/sub-xl251215b/sub-xl251215b_ses-xl251215b-260318-IPsaline_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002095/sub-xl260129a/sub-xl260129a_ses-xl260129a-260318-IPCNO_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002095/sub-xl251215b/sub-xl251215b_ses-xl251215b-260320-CNOInfusion_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002095/sub-xl260129a/sub-xl260129a_ses-xl260129a-260319-IPsaline_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002095/sub-xl260129a/sub-xl260129a_ses-xl260129a-260320-CNOinfusion_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002095/sub-xl260129a/sub-xl260129a_ses-xl260129a-260323-salineInfusion_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002095/sub-xl260129a/sub-xl260129a_ses-xl260129a-260325-CNOinfusion_ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 12)
+Registered 12 of 12 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 002095 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/002095/002095/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/002095/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
